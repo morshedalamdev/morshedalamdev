@@ -23,7 +23,7 @@ I also have basic understanding of **Data Engineering** skills.
 
 ## Current Focus
 
-- 🧱 Learning more about **Go(Golang)* through hands-on study.
+- 🧱 Learning more about **Go(Golang)** through hands-on study.
 - ⚙️ Improving backend design, processing reliability, and deployment workflows.
 - 🧠 Practicing data structures and algorithms on [LeetCode](https://leetcode.com/u/morshedalamdev) and [HackerRank](https://www.hackerrank.com/profile/morshedalamdev).
 
