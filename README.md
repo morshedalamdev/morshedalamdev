@@ -2,23 +2,28 @@
 
 <img src="morshedalam.jpg" width="100%" alt="Morshed Alam">
 
-I'm a **Software Engineer**, with 5 years of experience building web applications, backend services, and systems that connect physical devices to software.
+I'm a **Software Engineer** focused on backend architecture, full-stack development and AI integration.
 
-My work spans **frontend development, backend architecture, database design, IoT integration, and cloud operations**. I enjoy understanding how the pieces fit together—from the interface someone uses to the API, device connection, and deployment workflow behind it.
+My work spans across the full software lifecycle, from designing systems and building products to scalable, secure, and high-performance in production. 
 
-I also have basic understanding of **Data Engineering** skills.
+I also have basic knowledge of **Data Engineering** as well.
 
-[Resume](https://www.morshedalam.dev/morshed_alam_resume.pdf) · [Portfolio](https://www.morshedalam.dev/) · [LinkedIn](https://www.linkedin.com/in/morshedalamdev/) · [Email](mailto:morshedalam.dev@outlook.com)
+My recent work focuses on integrating LLMs, computer vision into software applications. I also incorporate **AI-assisted development** tools into my engineering workflow to explore solutions, accelerate development, and refine implementations.
+
+[Resume](https://www.morshedalam.dev/assets/morshed_alam_resume.pdf) · [Portfolio](https://www.morshedalam.dev/) · [LinkedIn](https://www.linkedin.com/in/morshedalamdev/) · [Email](mailto:morshedalam.dev@outlook.com)
 
 
-## Technical Arsenal
+## Technical Skills
 
-- **Languages:** TypeScript, JavaScript, Go, Python, SQL
-- **Frontend:** React, Next.js, Vite, Tailwind CSS, React Native
-- **Backend and APIs:** Node.js, NestJS, Express.js, FastAPI, Microservices, REST APIs, WebSockets, Socket.IO
-- **Databases and processing:** PostgreSQL/pgVector, MongoDB, Firebase, Redis, TypeORM, SQLAlchemy, RabbitMQ
-- **IoT integration:** TCP communication, binary protocol handling, device data ingestion, telemetry and alarm processing
-- **Cloud and delivery:** Azure, Alibaba Cloud ECS, Linux, Docker, Nginx, Kubernetes, GitHub Actions, Cloudflare Pages, CI/CD
+| Category | Technologies |
+|----------|-------------|
+| **Languages** | TypeScript, JavaScript, Python, Go, SQL |
+| **Frontend** | React, Next.js, Vite, Tailwind CSS |
+| **Backend** | Node.js, NestJS, Express.js, FastAPI |
+| **Databases** | PostgreSQL, MongoDB, Redis, RabbitMQ |
+| **APIs & Communication** | REST, GraphQL, gRPC, WebSockets, TCP/IP |
+| **Applied AI** | LLM Integration, Computer Vision, RAG, MCP, AI Agents |
+| **Cloud & DevOps** | Azure, Alibaba Cloud, Cloudflare, Docker, Kubernetes, Nginx, GitHub Actions |
 
 
 ## Current Focus
@@ -27,18 +32,6 @@ I also have basic understanding of **Data Engineering** skills.
 - ⚙️ Improving backend design, processing reliability, and deployment workflows.
 - 🧠 Practicing data structures and algorithms on [LeetCode](https://leetcode.com/u/morshedalamdev) and [HackerRank](https://www.hackerrank.com/profile/morshedalamdev).
 
-I use **AI** to support planning, implementation, refactoring, testing, and documentation. I take responsibility for reviewing the work, validating behavior, and making the final engineering decisions.
+## Beyond Code
 
-Outside engineering, I enjoy **hiking and photography**.
-
-
-## Let's Connect
-
-I'm open to **Software Engineer**, **Backend Engineer**, and **Full-Stack Engineer** opportunities. 
-
-- **Portfolio:** [morshedalam.dev](https://www.morshedalam.dev/)
-- **LinkedIn:** [morshedalamdev](https://www.linkedin.com/in/morshedalamdev/)
-- **Email:** [morshedalam.dev@outlook.com](mailto:morshedalam.dev@outlook.com)
-- **Freelance:** [Tech Infiny on Fiverr](https://www.fiverr.com/tech_infiny)
-
-[Facebook](https://facebook.com/itsmorshedalam) · [Instagram](https://instagram.com/its_morshedalam) · [X](https://twitter.com/morshedalamdev)
+I enjoy hiking, exploring new places and getting lost in a good book.
