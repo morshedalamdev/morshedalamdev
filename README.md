@@ -10,7 +10,7 @@ I also have basic knowledge of **Data Engineering** as well.
 
 My recent work focuses on integrating LLMs, computer vision into software applications. I also incorporate **AI-assisted development** tools into my engineering workflow to explore solutions, accelerate development, and refine implementations.
 
-[Resume](https://www.morshedalam.dev/assets/morshed_alam_resume.pdf) · [Portfolio](https://www.morshedalam.dev/) · [LinkedIn](https://www.linkedin.com/in/morshedalamdev/) · [Email](mailto:morshedalam.dev@outlook.com)
+[Resume](https://morshedalamdev.vercel.app/assets/morshed_alam_resume.pdf) · [Portfolio](https://morshedalamdev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/morshedalamdev) · [Email](mailto:morshedalam.dev@outlook.com)
 
 
 ## Technical Skills
